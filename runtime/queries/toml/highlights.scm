@@ -5,13 +5,13 @@
   (bare_key)
   (dotted_key)
   (quoted_key)
-] @type)
+] @label)
 
 (table_array_element [
   (bare_key)
   (dotted_key)
   (quoted_key)
-] @type)
+] @label)
 
 (pair [
   (bare_key)
